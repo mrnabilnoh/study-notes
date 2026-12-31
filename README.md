@@ -19,7 +19,8 @@ study-notes/
 	├── cloudops-engineer-soa-c03.md
 	├── devops-engineer-dop-c02.md
 	├── solutions-architect-professional-sap-c02.md
-	└── security-specialty-scs-c03.md
+	├── security-specialty-scs-c03.md
+	└── advanced-networking-specialty-ans-c01.md
 ```
 
 - [AWS AI Business Strategist (AIB-C01)](aws/ai-business-strategist-aib-c01.md)
@@ -32,6 +33,7 @@ study-notes/
 - [AWS DevOps Engineer - Professional (DOP-C02)](aws/devops-engineer-dop-c02.md)
 - [AWS Solutions Architect - Professional (SAP-C02)](aws/solutions-architect-professional-sap-c02.md)
 - [AWS Security - Specialty (SCS-C03)](aws/security-specialty-scs-c03.md)
+- [AWS Advanced Networking - Specialty (ANS-C01)](aws/advanced-networking-specialty-ans-c01.md)
 
 Longer explanations and related study material are available on my [study notes blog](https://www.nabilnoh.com/categories/study-notes/).
 
